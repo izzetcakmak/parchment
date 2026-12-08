@@ -1,0 +1,10 @@
+[project]
+name = "parchment"
+version = "0.1.0"
+description = "Evidence-grounded web claim notary: a GenLayer Intelligent Contract by Pergamon Labs"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
