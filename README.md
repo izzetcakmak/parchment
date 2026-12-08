@@ -21,7 +21,7 @@ Pergamon, where parchment was perfected as a writing material.
 
 | Network | Contract | Links |
 |---|---|---|
-| GenLayer Studionet | `0x31428960dB0CF8e1cc823A5B3c3582668727E25E` | [Explorer](https://explorer-studio.genlayer.com/address/0x31428960dB0CF8e1cc823A5B3c3582668727E25E) · [Open in Studio](https://studio.genlayer.com/?import-contract=0x31428960dB0CF8e1cc823A5B3c3582668727E25E) |
+| GenLayer Studionet | `0xa8f083d2C77316608C3662443ba47Df51512f605` | [Explorer](https://explorer-studio.genlayer.com/address/0xa8f083d2C77316608C3662443ba47Df51512f605) · [Open in Studio](https://studio.genlayer.com/?import-contract=0xa8f083d2C77316608C3662443ba47Df51512f605) |
 
 Studionet is GenLayer's hosted development network; its state can be reset over time.
 
