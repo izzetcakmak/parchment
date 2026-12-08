@@ -17,6 +17,14 @@ public page says.
 Built by [Pergamon Labs](https://izzetc.com) in Bergama, Türkiye. The name is a nod to
 Pergamon, where parchment was perfected as a writing material.
 
+## Live deployment
+
+| Network | Contract | Links |
+|---|---|---|
+| GenLayer Studionet | `0x31428960dB0CF8e1cc823A5B3c3582668727E25E` | [Explorer](https://explorer-studio.genlayer.com/address/0x31428960dB0CF8e1cc823A5B3c3582668727E25E) · [Open in Studio](https://studio.genlayer.com/?import-contract=0x31428960dB0CF8e1cc823A5B3c3582668727E25E) |
+
+Studionet is GenLayer's hosted development network; its state can be reset over time.
+
 ---
 
 ## Why it exists
